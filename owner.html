@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>MK's Hub owner</title>
+<meta name="description" content="Official shop of MK (Madhu Krishna): books, sketches, paintings and commissions.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>MK's Hub</h1><p>Owner page · <a href="./">View shop</a></p></header>
+<main>
+  <p id="note" role="status"></p>
+  <form id="login" hidden>
+    <label>Email <input name="email" type="email" required autocomplete="username"></label>
+    <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+    <button>Sign in</button>
+  </form>
+  <div id="panel" hidden>
+    <h2>Commission requests</h2>
+    <div id="asks"></div>
+    <h2 id="formTitle">Add a work</h2>
+    <form id="work">
+      <label>Type <select name="kind"><option value="book">Book</option><option value="sketch">Sketch</option><option value="painting">Painting</option><option value="nft">NFT</option><option value="other">Other</option></select></label>
+      <label>Title <input name="title" required maxlength="150"></label>
+      <label>Description <textarea name="description" rows="5" maxlength="4000"></textarea></label>
+      <label>Price (for example ₹199) <input name="price" maxlength="40"></label>
+      <label>Buying links, one per line (Amazon, Meesho…) <textarea name="links" rows="3"></textarea></label>
+      <label>Picture <input name="picture" type="file" accept="image/jpeg,image/png,image/webp,image/avif"></label>
+      <label class="check"><input name="visible" type="checkbox" checked> Show in the shop</label>
+      <button type="submit">Save</button>
+      <button type="button" class="chip" id="clear">Clear</button>
+    </form>
+    <h2>Your works</h2>
+    <div id="mine"></div>
+    <p><button class="chip" id="signout">Sign out</button></p>
+  </div>
+</main>
+<script type="module" src="owner.js"></script>
+</body>
+</html>
